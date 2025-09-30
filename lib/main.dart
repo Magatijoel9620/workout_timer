@@ -31,18 +31,29 @@ final List<Exercise> _bodyweightPlan = [
   Exercise(id: _id('JumpSquats'), name: 'Jump Squats', duration: 45, description: 'Explode up from squat and land softly.'),
   Exercise(id: _id('PushUps'), name: 'Push-Ups', duration: 45, description: 'Lower chest near floor, push back up.'),
   Exercise(id: _id('Plank'), name: 'Plank', duration: 60, description: 'Hold strong core, body straight.'),
-  Exercise(id: _id('DumbbellRows'), name: 'Dumbbell Rows', duration: 45, description: 'Row dumbbells keeping back flat.'),
+  Exercise(id: _id('MountainClimbers'), name: 'Mountain Climbers', duration: 45, description: 'Drive knees quickly toward chest.'),
+  Exercise(id: _id('Burpees'), name: 'Burpees', duration: 45, description: 'Drop into push-up, jump explosively.'),
+  Exercise(id: _id('Lunges'), name: 'Forward Lunges', duration: 45, description: 'Step forward, lower back knee close to ground.'),
+  Exercise(id: _id('GluteBridge'), name: 'Glute Bridge', duration: 45, description: 'Lift hips up, squeeze glutes.'),
+  Exercise(id: _id('SupermanHold'), name: 'Superman Hold', duration: 45, description: 'Lift arms and legs off floor, hold.'),
   Exercise(id: _id('RussianTwists'), name: 'Russian Twists', duration: 45, description: 'Twist torso side-to-side.'),
+  Exercise(id: _id('LegRaises'), name: 'Leg Raises', duration: 45, description: 'Keep core tight, raise legs up slowly.'),
 ];
 
-// === Dumbbell Plan (short) ===
+// === Dumbbell Plan ===
 final List<Exercise> _dumbbellPlan = [
   Exercise(id: _id('GobletSquat'), name: 'Dumbbell Goblet Squat', duration: 45, description: 'Hold DB at chest, squat deep.'),
   Exercise(id: _id('DBLunges'), name: 'Dumbbell Reverse Lunges', duration: 45, description: 'Step back, alternate legs.'),
   Exercise(id: _id('RDL'), name: 'Dumbbell Deadlifts', duration: 60, description: 'Hinge at hips, back flat.'),
   Exercise(id: _id('DBCurls'), name: 'Bicep Curls', duration: 45, description: 'Controlled full range.'),
   Exercise(id: _id('OHPress'), name: 'Overhead Press', duration: 45, description: 'Press DBs overhead, no arch.'),
+  Exercise(id: _id('LateralRaises'), name: 'Lateral Raises', duration: 45, description: 'Lift DBs to shoulder height, arms slightly bent.'),
+  Exercise(id: _id('RenegadeRows'), name: 'Renegade Rows', duration: 45, description: 'Row DBs in push-up position, alternate arms.'),
+  Exercise(id: _id('DBChestPress'), name: 'Dumbbell Chest Press', duration: 45, description: 'Press DBs upward from chest, controlled.'),
+  Exercise(id: _id('HammerCurls'), name: 'Hammer Curls', duration: 45, description: 'Curl with neutral grip for forearms.'),
+  Exercise(id: _id('DBSideBend'), name: 'Dumbbell Side Bends', duration: 45, description: 'Hold DB, bend sideways to engage obliques.'),
 ];
+
 
 List<Exercise> buildQueue(List<Exercise> plan) {
   const blockSize = 5;
